@@ -9,6 +9,7 @@ Expense Tracking: Categorized monthly spending patterns.
 Budget vs. Actual: Variance analysis to monitor savings goals.
 
 Visual Insights: Dynamic charts (Pie & Column) for quick financial health checks.
+![Dashboard Screenshot](Personal Finance Analytics Dashboard - 2026.png)
 
 Excel Version: Optimized for Excel 2007 compatibility.
 
